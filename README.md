@@ -25,9 +25,9 @@ python recipes/building_permits.py
 High-dollar commercial building permits ($250K+): 49,107 rows, issued 2024-11-24 to 2026-11-18
 https://specstream.ai/data/commercial-permits
 
-Issued      Value    Permit type                            Work  City             Contractor
-2026-11-18  497635   COMMERCIAL BUILDING                    ADD   Bethesda
-2026-11-18  413873   Electrical Service / Circuit / Feeder        New Orleans, LA
+Issued      Value    Permit type                            Work                  City               Contractor
+2026-11-18  497635   COMMERCIAL BUILDING                    ADD                   Bethesda
+...
 ```
 
 Without a key, each prints the 10 newest rows. Narrow any dataset by city, state, license type, NAICS code, permit value or work type:
